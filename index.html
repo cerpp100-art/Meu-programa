@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão Condominial - Standalone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="public/css/style.css">
+</head>
+<body>
+    <div id="toast" class="toast">Alteração salva com sucesso!</div>
+
+    <!-- Menu mobile toggle -->
+    <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <img id="main-logo-img" src="" alt="Logo" style="display:none; max-width: 140px; margin-bottom: 10px;">
+            <h3 id="brand-text">Gestão Condominial</h3>
+        </div>
+        
+        <nav>
+            <button onclick="switchApp('agenda')" class="nav-btn active" id="btn-agenda">
+                <i class="fas fa-calendar-check"></i> Agenda de Tarefas
+            </button>
+            <button onclick="switchApp('reservas')" class="nav-btn" id="btn-reservas">
+                <i class="fas fa-building-user"></i> Reservas e Mudanças
+            </button>
+            <button onclick="switchApp('pernoite')" class="nav-btn" id="btn-pernoite">
+                <i class="fas fa-car-side"></i> Autorização Pernoite
+            </button>
+            <button onclick="switchApp('manutencao')" class="nav-btn" id="btn-manutencao">
+                <i class="fas fa-tools"></i> Manutenção (O.S)
+            </button>
+            <button onclick="switchApp('moradores')" class="nav-btn" id="btn-moradores">
+                <i class="fas fa-users"></i> Moradores
+            </button>
+            <button onclick="switchApp('funcionarios')" class="nav-btn" id="btn-funcionarios">
+                <i class="fas fa-user-tie"></i> Funcionários
+            </button>
+            <button onclick="switchApp('prestadores')" class="nav-btn" id="btn-prestadores">
+                <i class="fas fa-user-gear"></i> Prestadores
+            </button>
+            <button onclick="switchApp('empresas')" class="nav-btn" id="btn-empresas">
+                <i class="fas fa-building"></i> Empresas
+            </button>
+            <button onclick="switchApp('pagamentos')" class="nav-btn" id="btn-pagamentos">
+                <i class="fas fa-dollar-sign"></i> Pagamentos
+            </button>
+            <button onclick="switchApp('biblioteca')" class="nav-btn" id="btn-biblioteca">
+                <i class="fas fa-book"></i> Biblioteca
+            </button>
+            <button onclick="switchApp('agua')" class="nav-btn" id="btn-agua">
+                <i class="fas fa-tint"></i> Controle de Água
+            </button>
+            <button onclick="switchApp('veiculos')" class="nav-btn" id="btn-veiculos">
+                <i class="fas fa-car"></i> Controle de Veículos
+            </button>
+            <button onclick="switchApp('config')" class="nav-btn" id="btn-config">
+                <i class="fas fa-cog"></i> Configurações
+            </button>
+        </nav>
+    </div>
+
+    <div class="main-content">
+        <div class="top-bar">
+            <h2 id="view-title">Agenda de Tarefas</h2>
+            <div class="top-bar-actions">
+                <span id="operador-badge" class="badge">Operador: Admin</span>
+            </div>
+        </div>
+        <div id="app-viewport" class="viewport"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="public/js/standalone-db.js"></script>
+    <script src="public/js/core.js"></script>
+    <script src="public/js/agenda.js"></script>
+    <script src="public/js/reservas.js"></script>
+    <script src="public/js/pernoite.js"></script>
+    <script src="public/js/manutencao.js"></script>
+    <script src="public/js/moradores.js"></script>
+    <script src="public/js/funcionarios.js"></script>
+    <script src="public/js/prestadores.js"></script>
+    <script src="public/js/empresas.js"></script>
+    <script src="public/js/pagamentos.js"></script>
+    <script src="public/js/biblioteca.js"></script>
+    <script src="public/js/agua.js"></script>
+    <script src="public/js/veiculos.js"></script>
+</body>
+</html>
